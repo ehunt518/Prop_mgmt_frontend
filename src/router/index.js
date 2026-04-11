@@ -7,17 +7,16 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: HomeView,
+      component: HomeView
     },
+    // --- NEW ROUTE WE ARE ADDING ---
     {
-      path: '/about',
-      name: 'about',
-      // route level code-splitting
-      // this generates a separate chunk (About.[hash].js) for this route
-      // which is lazy-loaded when the route is visited.
-      component: () => import('../views/AboutView.vue'),
-    },
-  ],
+      path: '/financials',
+      name: 'financials',
+      // This lazy-loads the page only when the user clicks the button
+      component: () => import('../views/FinancialsView.vue')
+    }
+  ]
 })
 
 export default router
